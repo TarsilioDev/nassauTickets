@@ -1,0 +1,23 @@
+{
+  "name": "nassautickets-backend",
+  "version": "1.0.0",
+  "description": "API do nassauTickets - controle de atendimento para laboratório de análises clínicas",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test test/*.test.js",
+    "db:init": "node scripts/initDb.js",
+    "simular": "node scripts/simular.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5"
+  }
+}
