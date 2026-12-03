@@ -13,10 +13,10 @@ Organizar a fila com regras de prioridade (SP, SE e SG), registrar todo o ciclo 
 
 | Nome | Matrícula | Papel |
 |---------------|-----------|---------------|
-| Nome do aluno | 000000 | Scrum Master |
-| Nome do aluno | 000000 | Documentador |
-| Nome do aluno | 000000 | Desenvolvedor |
-| Nome do aluno | 000000 | Testador |
+| Tarsilio Aureliano | 01803880 | Scrum Master |
+| Tarsilio Aureliano | 01803880 | Documentador |
+| Tarsilio Aureliano | 01803880 | Desenvolvedor |
+| Tarsilio Aureliano | 01803880 | Testador |
 
 ## Tecnologias
 | Camada | Tecnologia | Justificativa |
